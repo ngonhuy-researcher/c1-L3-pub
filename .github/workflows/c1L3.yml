@@ -1,0 +1,11 @@
+name: c1L3-annot
+on:
+  push:
+    branches: [c1L3-pr]
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error file=c1L3-pr.txt,line=1,title=c1L3t<i id=c1L3title>T</i>::c1L3m<i id=c1L3ann data-c1L3=1 class=c1L3cls>M</i><b>bold</b><style>.c1L3x{color:red}</style><img src=x>"
+          echo "::warning file=c1L3-pr.txt,line=1::&lt;i id=c1L3esc&gt;E&lt;/i&gt; %3Ci id=c1L3pct%3E"
